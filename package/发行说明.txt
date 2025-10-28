@@ -1,0 +1,10 @@
+2025/1/15
+添加depth_mapping和depth_mapping_input绑定，修改一些结构体转换为字符串的方式。
+2525/2/6
+添加base_object、base_object_shared_ptr_bvec、base_object_variant、binding_objects、coordinate和pt_cloud相关绑定。
+2525/2/13
+添加coordinate和pt_cloud深拷贝函数，以及calculate_boundary、calculate_curvature、read_file，write_file函数。
+2525/2/17
+修复camera_para，camera_para2 field 设置函数和增加rotate_3d和pose_3d to string函数。
+2525/3/24
+添加函数get_turntable_pos_by_index和get_robot_pos_by_index绑定

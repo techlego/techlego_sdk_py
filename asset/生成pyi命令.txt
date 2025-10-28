@@ -1,0 +1,2 @@
+$env:PYTHONPATH="D:\\soft_product1\\techlego_sdk\\Python\\techlego_python_lib\\x64\\Debug"
+pybind11-stubgen techlego_sdk 
